@@ -1,0 +1,6 @@
+{
+  "name": "Cintage Official",
+  "description": "ร้านค้าออนไลน์และระบบ POS อย่างเป็นทางการของ Cintage Official — Pollypocket Cintage♡ CT2245 Cardigan ราคา 990 บาท ไซส์ S และ M",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
